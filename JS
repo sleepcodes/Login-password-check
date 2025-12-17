@@ -1,0 +1,16 @@
+let loginAttempts = 0;
+let password = "1234";
+function submitPassword() {
+  const passwordInput = document.getElementById("input-2").value;
+  if (loginAttempts < 3) {
+    if (passwordInput === password) {
+      console.log("Welcome back");
+    } else {
+      console.log("Incorrect password! Try again!");
+      loginAttempts++;
+    }
+  }
+  if (loginAttempts === 3) {
+      console.log("Account locked. Contact support for further assistance.");
+  }
+}
